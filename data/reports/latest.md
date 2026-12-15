@@ -1,4 +1,4 @@
-# Appropriations testimony guidelines check, 2026-12-07 22:35 EST
+# Appropriations testimony guidelines check, 2026-12-15 06:31 EST
 
 Checked 12 subcommittee page(s): 0 updated, 12 unchanged, 0 first check, 0 broken. 46 requests.
 
