@@ -83,3 +83,15 @@ checked_at,subcommittee_id,subcommittee,status,updated,what_changed,problem,dead
 2026-12-15T06:31:08-05:00,senate-milcon-va,"Military Construction, Veterans Affairs, and Related Agencies",ok,no,,,2026-05-15,https://www.appropriations.senate.gov/imo/media/doc/owt_guidelines_mcva_fy_27.pdf,f683c81ccc50829a,955c73f526467772
 2026-12-15T06:31:08-05:00,senate-sfops,"State, Foreign Operations, and Related Programs",ok,no,,,2026-06-30,https://www.appropriations.senate.gov/imo/media/doc/owt_guidelines_sfops_fy_27.pdf,4adddc06e253ad58,f30ee7d7339daa67
 2026-12-15T06:31:08-05:00,senate-thud,"Transportation, Housing and Urban Development, and Related Agencies",ok,no,,,,https://www.appropriations.senate.gov/imo/media/doc/owt_guidelines_thud_fy27.pdf,695d02baebef134e,b5643b2c403210ef
+2026-12-21T17:06:58-05:00,senate-ag,"Agriculture, Rural Development, Food and Drug Administration, and Related Agencies",broken,unknown,,testimony link: no 'Submit Written Testimony' link on the page,,,,
+2026-12-21T17:06:58-05:00,senate-cjs,"Commerce, Justice, Science, and Related Agencies",broken,unknown,,testimony link: no 'Submit Written Testimony' link on the page,,,,
+2026-12-21T17:06:58-05:00,senate-defense,Defense,broken,unknown,,testimony link: no 'Submit Written Testimony' link on the page,,,,
+2026-12-21T17:06:58-05:00,senate-energy-water,Energy and Water Development,broken,unknown,,testimony link: no 'Submit Written Testimony' link on the page,,,,
+2026-12-21T17:06:58-05:00,senate-fsgg,Financial Services and General Government,broken,unknown,,testimony link: no 'Submit Written Testimony' link on the page,,,,
+2026-12-21T17:06:58-05:00,senate-homeland,Homeland Security,broken,unknown,,testimony link: no 'Submit Written Testimony' link on the page,,,,
+2026-12-21T17:06:58-05:00,senate-interior,"Interior, Environment, and Related Agencies",broken,unknown,,testimony link: no 'Submit Written Testimony' link on the page,,,,
+2026-12-21T17:06:58-05:00,senate-labor-hhs,"Labor, Health and Human Services, Education, and Related Agencies",broken,unknown,,testimony link: no 'Submit Written Testimony' link on the page,,,,
+2026-12-21T17:06:58-05:00,senate-leg-branch,Legislative Branch,broken,unknown,,testimony link: no 'Submit Written Testimony' link on the page,,,,
+2026-12-21T17:06:58-05:00,senate-milcon-va,"Military Construction, Veterans Affairs, and Related Agencies",broken,unknown,,testimony link: no 'Submit Written Testimony' link on the page,,,,
+2026-12-21T17:06:58-05:00,senate-sfops,"State, Foreign Operations, and Related Programs",broken,unknown,,testimony link: no 'Submit Written Testimony' link on the page,,,,
+2026-12-21T17:06:58-05:00,senate-thud,"Transportation, Housing and Urban Development, and Related Agencies",broken,unknown,,testimony link: no 'Submit Written Testimony' link on the page,,,,
